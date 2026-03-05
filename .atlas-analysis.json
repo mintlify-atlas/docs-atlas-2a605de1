@@ -1,0 +1,201 @@
+{
+  "projectType": "api-service",
+  "projectName": "WuzAPI",
+  "projectDescription": "RESTful API for WhatsApp using the Whatsmeow library with multi-device support",
+  "theme": "aspen",
+  "primaryColor": "#dcbc88",
+  "lightColor": "#735325",
+  "darkColor": "#393838",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/environment-variables",
+              "configuration/database",
+              "configuration/webhooks",
+              "configuration/security"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/authentication",
+              "guides/session-management",
+              "guides/sending-messages",
+              "guides/receiving-webhooks",
+              "guides/group-management",
+              "guides/s3-storage",
+              "guides/rabbitmq-integration"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/docker",
+              "deployment/docker-swarm",
+              "deployment/production"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api-reference/overview",
+              "api-reference/authentication"
+            ]
+          },
+          {
+            "group": "Admin",
+            "pages": [
+              "api-reference/admin/list-users",
+              "api-reference/admin/create-user",
+              "api-reference/admin/update-user",
+              "api-reference/admin/delete-user"
+            ]
+          },
+          {
+            "group": "Session",
+            "pages": [
+              "api-reference/session/connect",
+              "api-reference/session/disconnect",
+              "api-reference/session/logout",
+              "api-reference/session/status",
+              "api-reference/session/qr-code"
+            ]
+          },
+          {
+            "group": "Messages",
+            "pages": [
+              "api-reference/messages/send-text",
+              "api-reference/messages/send-image",
+              "api-reference/messages/send-audio",
+              "api-reference/messages/send-video",
+              "api-reference/messages/send-document",
+              "api-reference/messages/send-sticker",
+              "api-reference/messages/send-location",
+              "api-reference/messages/send-contact",
+              "api-reference/messages/send-poll",
+              "api-reference/messages/react",
+              "api-reference/messages/mark-read"
+            ]
+          },
+          {
+            "group": "Users",
+            "pages": [
+              "api-reference/users/check-user",
+              "api-reference/users/get-info",
+              "api-reference/users/get-avatar",
+              "api-reference/users/get-contacts"
+            ]
+          },
+          {
+            "group": "Groups",
+            "pages": [
+              "api-reference/groups/list-groups",
+              "api-reference/groups/create-group",
+              "api-reference/groups/get-info",
+              "api-reference/groups/invite-link",
+              "api-reference/groups/update-photo",
+              "api-reference/groups/update-name",
+              "api-reference/groups/update-participants"
+            ]
+          },
+          {
+            "group": "Webhooks",
+            "pages": [
+              "api-reference/webhooks/configure",
+              "api-reference/webhooks/get-config",
+              "api-reference/webhooks/delete-config"
+            ]
+          },
+          {
+            "group": "S3 Storage",
+            "pages": [
+              "api-reference/s3/configure",
+              "api-reference/s3/get-config",
+              "api-reference/s3/test-connection",
+              "api-reference/s3/delete-config"
+            ]
+          },
+          {
+            "group": "HMAC Security",
+            "pages": [
+              "api-reference/hmac/configure",
+              "api-reference/hmac/get-config",
+              "api-reference/hmac/delete-config"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "RESTful API for WhatsApp messaging",
+    "Multi-device and concurrent session support",
+    "Webhook integration for events",
+    "S3 storage for media files",
+    "HMAC signature verification",
+    "RabbitMQ integration",
+    "PostgreSQL and SQLite support",
+    "Docker deployment ready"
+  ],
+  "publicApiSurface": [
+    "POST /session/connect",
+    "POST /session/disconnect",
+    "POST /session/logout",
+    "GET /session/status",
+    "GET /session/qr",
+    "POST /chat/send/text",
+    "POST /chat/send/image",
+    "POST /chat/send/audio",
+    "POST /chat/send/video",
+    "POST /chat/send/document",
+    "POST /chat/send/sticker",
+    "POST /chat/send/location",
+    "POST /chat/send/contact",
+    "POST /chat/send/poll",
+    "POST /chat/react",
+    "POST /chat/markread",
+    "POST /user/check",
+    "POST /user/info",
+    "POST /user/avatar",
+    "GET /user/contacts",
+    "POST /group/create",
+    "GET /group/list",
+    "GET /group/info",
+    "GET /group/invitelink",
+    "POST /group/photo",
+    "POST /group/name",
+    "POST /group/updateparticipants",
+    "POST /webhook",
+    "GET /webhook",
+    "DELETE /webhook",
+    "POST /session/s3/config",
+    "GET /session/s3/config",
+    "POST /session/s3/test",
+    "DELETE /session/s3/config",
+    "POST /session/hmac/config",
+    "GET /session/hmac/config",
+    "DELETE /session/hmac/config",
+    "GET /admin/users",
+    "POST /admin/users",
+    "PUT /admin/users/{id}",
+    "DELETE /admin/users/{id}"
+  ]
+}
